@@ -1,0 +1,27 @@
+body {
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+table {
+    caption-side: top;
+    border: 4px double black;
+    /* Vora doble */
+    border-collapse: collapse;
+    text-align: right;
+    /* títol a la dreta (segons instrucció) */
+}
+
+td,
+th {
+    border: 1px solid black;
+    color: #380B61;
+    padding: 20px;
+}
+
+th {
+    text-align: center;
+}
+
+td {
+    text-align: right;
+}

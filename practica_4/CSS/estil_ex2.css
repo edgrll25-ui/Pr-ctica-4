@@ -1,0 +1,42 @@
+body {
+    background-color: #fbf37d;
+    font-family: fantasy;
+}
+
+h1 {
+    color: #4d194d;
+    font-family: monospace;
+    text-align: left;
+    text-decoration: cursive;
+}
+
+h6 {
+    color: #993366;
+    font-family: monospace;
+    text-align: right;
+}
+
+p {
+    text-size-adjust: 150%;
+    text-decoration: justify;
+    text-indent: 10%;
+}
+
+b {
+    color: #990099;
+    text-decoration: overline;
+}
+
+img {
+    border-style: dotted;
+    width: 15%;
+    height: auto;
+}
+
+ul {
+    list-style-type: square;
+}
+
+ol {
+    list-style-type: lower-greek;
+}

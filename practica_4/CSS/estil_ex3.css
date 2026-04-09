@@ -1,0 +1,34 @@
+body {
+    font-family: monospace;
+}
+
+table {
+    caption-side: bottom;
+    border: 1px solid black;
+    background-color: #9FFD87;
+    border-collapse: collapse;
+}
+
+td,
+th {
+    border: 1px solid black;
+    color: #380B61;
+    padding: 15px;
+}
+
+th,
+b {
+    text-align: left;
+}
+
+td {
+    text-align: right;
+}
+
+.captaula {
+    background-color: #5BFF33;
+}
+
+.filapati {
+    text-align: center;
+}
